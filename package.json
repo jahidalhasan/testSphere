@@ -1,0 +1,38 @@
+{
+  "name": "testSphere",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TestSphere – Web Application Quality Testing Suite. A complete QA portfolio project with a demo e-commerce application and a full testing ecosystem.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail --names server,client \"npm.cmd run dev:server\" \"npm.cmd run dev:client\"",
+    "install:all": "npm.cmd install && cd client && npm.cmd install && cd ../server && npm.cmd install",
+    "dev:server": "cd server && npm.cmd run dev",
+    "dev:client": "cd client && npm.cmd run dev",
+    "build:client": "cd client && npm.cmd run build",
+    "build:server": "cd server && npm.cmd run build",
+    "lint": "cd server && npm.cmd run lint && cd ../client && npm.cmd run lint",
+    "typecheck": "cd server && npm.cmd run typecheck && cd ../client && npm.cmd run typecheck",
+    "test:unit": "cd client && npm.cmd run test:unit",
+    "test:server": "cd server && npm.cmd run test",
+    "test:playwright": "cd qa/automation/playwright && npm.cmd run test",
+    "test:api": "echo \"Run the Postman collection in qa/api-testing or use Newman.\"",
+    "test:regression": "cd qa/automation/playwright && npm.cmd run test:regression",
+    "postinstall": "echo \"TestSphere installed. Run 'npm.cmd run install:all' if needed.\""
+  },
+  "keywords": [
+    "qa",
+    "test-automation",
+    "playwright",
+    "ecommerce",
+    "portfolio",
+    "quality-assurance"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "playwright": "^1.66.0"
+  }
+}

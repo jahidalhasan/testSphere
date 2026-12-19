@@ -1,0 +1,8 @@
+{
+  "name": "@testsphere/playwright",
+  "private": true,
+  "scripts": {
+    "test": "playwright test -c ../../../playwright.config.ts",
+    "test:regression": "playwright test -c ../../../playwright.config.ts --grep \"regression\""
+  }
+}

@@ -1,0 +1,18 @@
+Requirement ID,Feature,Test Case IDs,Test Type,Coverage Status
+REQ-001,User Registration,T-001,T-002,T-003,Tested
+REQ-002,User Login,T-004,T-005,T-006,Tested
+REQ-003,User Logout,T-007,Functional,Tested
+REQ-004,Product Browsing,T-008,T-009,T-010,T-011,Tested
+REQ-005,Product Search,T-012,T-013,Functional,Tested
+REQ-006,Category Filtering,T-014,T-015,Functional,Tested
+REQ-007,Product Sorting,T-016,T-017,T-018,Tested
+REQ-008,Cart Operations,T-019,T-020,T-021,T-022,Tested
+REQ-009,Coupon Validation,T-023,T-024,T-025,Tested
+REQ-010,Checkout Process,T-026,T-027,T-028,T-029,T-030,Tested
+REQ-011,Order Creation,T-031,T-032,Tested
+REQ-012,Order History,T-033,T-034,Tested
+REQ-013,Admin Panel,T-035,T-036,T-037,Tested
+REQ-014,Authentication,T-001,T-002,T-003,T-004,T-005,T-006,T-007,Tested
+REQ-015,Authorization,T-007,T-037,Functional,Tested
+REQ-016,Responsive Layout,T-038,T-039,T-040,Tested
+REQ-017,Accessibility Checks,T-041,Accessibility,Tested

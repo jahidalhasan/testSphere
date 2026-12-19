@@ -1,0 +1,25 @@
+{
+  "info": {
+    "name": "TestSphere Store API",
+    "schema": "https://schema.getpostman.com/schema/collection/v2.1.0",
+    "description": "Postman collection for TestSphere Store",
+    "_exporterVersion": "2.5.0"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    }
+  ],
+  "item": []
+}

@@ -1,0 +1,29 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local environment files; keep example templates versioned
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local databases and runtime logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.err
+*err.txt
+logs/
+
+# Test output
+test-results/
+playwright-report/
+blob-report/
+.vitest/
+playwright/.cache/
